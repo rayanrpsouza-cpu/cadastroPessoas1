@@ -26,6 +26,21 @@ namespace CadrastroDePessoas
             return idade;
         }
 
+        public int Idade
+        {
+            get
+            {
+                return idade;
+            }
+            set
+            {
+                if (value >= 0)
+                {
+                    idade = value;
+                }
+            }
+        }
+
         public void SetIdade(int novaIdade)
         {
             idade = novaIdade;
@@ -35,7 +50,7 @@ namespace CadrastroDePessoas
         {
 
             Console.WriteLine("Nome: " + GetNome());
-            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Idade: " + Idade);
         }
     }
 }

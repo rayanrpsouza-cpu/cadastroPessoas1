@@ -13,17 +13,20 @@ namespace CadrastroDePessoas
             Cliente cliente = new Cliente("CLI-001");
 
             cliente.SetNome("Ana Souza");
-            cliente.SetIdade(28);
+            cliente.Idade = 28;
+            Console.WriteLine(cliente.Idade);
 
             Funcionario funcionario = new Funcionario(4500.00m);
 
             funcionario.SetNome("Carlos Lima");
-            funcionario.SetIdade(35);
+            funcionario.Idade = 35;
+            Console.WriteLine(funcionario.Idade);
 
             Gerente gerente = new Gerente(42, 7000.00m, "Tecnologia");
 
             gerente.SetNome("Marina Alves");
-            gerente.SetIdade(35);
+            gerente.Idade = 35;
+            Console.WriteLine(gerente.Idade);
 
             cliente.CodigoCliente = "CLI-001";
             Console.WriteLine(cliente.CodigoCliente);

@@ -11,7 +11,9 @@ namespace CadrastroDePessoas
         public string Departamento;
 
         public Gerente(string nome, int idade, decimal salario, string departamento) : base(nome, idade, salario)
-        { Departamento = departamento; }
+        {
+            Departamento = departamento;
+        }
 
         public void ExibirDadosGerente()
         { 
@@ -24,7 +26,7 @@ namespace CadrastroDePessoas
         {
             Console.WriteLine("Gerente: " + GetNome());
             Console.WriteLine("Idade: " + Idade);
-            Console.WriteLine("Salário: " + Salario);
+            Console.WriteLine("Salário: " + salario);
             Console.WriteLine("Departamento: " + Departamento);
         }
     }

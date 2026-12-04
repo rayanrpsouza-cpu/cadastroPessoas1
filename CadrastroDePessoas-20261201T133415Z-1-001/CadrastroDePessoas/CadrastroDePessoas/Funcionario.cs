@@ -8,17 +8,28 @@ namespace CadrastroDePessoas
 {
     internal class Funcionario : Pessoa
     {
-        public decimal Salario;
+        public Funcionario(string nome, int idade, decimal salario)
+        : base(nome, idade)
+        {
+            this.salario = salario;
+        }
+
+        public Funcionario(string nome, int idade) : base(nome, idade)
+        {
+        }
+
+        public decimal salario;
+
 
         public decimal CalcularBonus()
         {
-            return Salario * 0.10m;
+            return salario * 0.10m;
 
         }
         public void ExibirDadosFuncionario()
         {
 
-          Console.WriteLine("Salário: " + Salario);
+          Console.WriteLine("Salário: " + salario);
           Console.WriteLine("Bonus: " + CalcularBonus());
           Apresentar();
         }
@@ -27,7 +38,7 @@ namespace CadrastroDePessoas
         {
             Console.WriteLine("Funcionário: " + GetNome());
             Console.WriteLine("Idade: " + Idade);
-            Console.WriteLine("Salário: " + Salario);
+            Console.WriteLine("Salário: " + salario);
         }
 
     }

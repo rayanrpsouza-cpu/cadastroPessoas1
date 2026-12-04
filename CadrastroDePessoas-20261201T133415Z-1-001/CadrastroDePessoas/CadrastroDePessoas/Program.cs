@@ -10,19 +10,19 @@ namespace CadrastroDePessoas
     {
         static void Main(string[] args)
         {
-            Cliente cliente = new Cliente("CLI-001");
+            Cliente cliente = new Cliente("", 20);
 
             cliente.SetNome("Ana Souza");
             cliente.Idade = 28;
             Console.WriteLine(cliente.Idade);
 
-            Funcionario funcionario = new Funcionario(4500.00m);
+            Funcionario funcionario = new Funcionario("Carlos Lima", 35, 4500.00m);
 
             funcionario.SetNome("Carlos Lima");
             funcionario.Idade = 35;
             Console.WriteLine(funcionario.Idade);
 
-            Gerente gerente = new Gerente(42, 7000.00m, "Tecnologia");
+            Gerente gerente = new Gerente("Marina Alvez",42, 7000.00m, "Tecnologia");
 
             gerente.SetNome("Marina Alves");
             gerente.Idade = 35;
@@ -30,6 +30,9 @@ namespace CadrastroDePessoas
 
             cliente.CodigoCliente = "CLI-001";
             Console.WriteLine(cliente.CodigoCliente);
+
+            Cliente clienteSemCodigo = new Cliente("Bruno Lima", 31);
+            Cliente clienteComCodigo = new Cliente("Ana Souza",28,"CLI-001");
 
             Pessoa pessoaCliente = cliente;
             Pessoa pessoaFuncionario = funcionario;

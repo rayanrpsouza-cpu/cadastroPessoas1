@@ -33,6 +33,8 @@ namespace CadrastroDePessoas
 
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
+            cliente.Apresentar();
+            cliente.Apresentar(true);
 
             Console.WriteLine();
             Console.WriteLine("=== FUNCIONÁRIO ===");

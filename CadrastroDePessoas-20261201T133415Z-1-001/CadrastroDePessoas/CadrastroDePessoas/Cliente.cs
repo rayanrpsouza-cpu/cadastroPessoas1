@@ -7,7 +7,19 @@ using System.Threading.Tasks;
 namespace CadrastroDePessoas
 {
     internal class Cliente : Pessoa
-    { 
+    {
+        public Cliente(string nome, int idade, string codigoCliente)
+        : base(nome, idade)
+        {
+            CodigoCliente = codigoCliente;
+        }
+
+        public Cliente(string nome, int idade)
+        : base(nome, idade)
+        {
+            CodigoCliente = "SEM-CODIGO";
+        }
+
         public string CodigoCliente { get; set; }
 
         public void ExibirDadosCliente()

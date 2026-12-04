@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace CadrastroDePessoas
 {
@@ -10,6 +11,12 @@ namespace CadrastroDePessoas
     {
         private string nome;
         private int idade;
+
+        public Pessoa(string nome, int idade)
+        {
+            this.nome = nome;
+            this.idade = idade;
+        }
 
         public string GetNome()
         {

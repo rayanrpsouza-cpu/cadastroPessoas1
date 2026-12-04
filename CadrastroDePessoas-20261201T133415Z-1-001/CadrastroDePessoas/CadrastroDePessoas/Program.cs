@@ -31,6 +31,14 @@ namespace CadrastroDePessoas
             cliente.CodigoCliente = "CLI-001";
             Console.WriteLine(cliente.CodigoCliente);
 
+            Pessoa pessoaCliente = cliente;
+            Pessoa pessoaFuncionario = funcionario;
+            Pessoa pessoaGerente = gerente;
+
+            pessoaCliente.Apresentar();
+            pessoaFuncionario.Apresentar();
+            pessoaGerente.Apresentar();
+
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
             cliente.Apresentar();

@@ -14,7 +14,6 @@ namespace CadrastroDePessoas
         {
             return Salario * 0.10m;
 
-            
         }
         public void ExibirDadosFuncionario()
         {
@@ -22,6 +21,13 @@ namespace CadrastroDePessoas
           Console.WriteLine("Salário: " + Salario);
           Console.WriteLine("Bonus: " + CalcularBonus());
           Apresentar();
+        }
+
+        public override void Apresentar()
+        {
+            Console.WriteLine("Funcionário: " + GetNome());
+            Console.WriteLine("Idade: " + Idade);
+            Console.WriteLine("Salário: " + Salario);
         }
 
     }
